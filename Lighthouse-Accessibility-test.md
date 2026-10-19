@@ -7,6 +7,7 @@
 <br>
 Het houdt vgm in dat de visuele hierarchie niet kloppend is, de kleuren contrast past niet bij elkaar en dat het botst.
 <br>
+<br>
 **<frame> or <iframe> elements do not have a title.**
 <br>
 <br>
