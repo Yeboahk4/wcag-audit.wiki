@@ -5,4 +5,4 @@ Deze website is toegankelijk voor gebruikers met screen readers, alleen niet hel
 ## **_Interactieve Elements Test_**
 Alle knoppen zijn klikbaar en zijn duidelijk definieerbaar. Meeste knoppen en links hebben een duidelijke naam en beschrijving, maar helaas niet alle!
 ## **_Heading and Landmark Tests_**
-De website bevat één duidelijke H1-kop en een logische hierarchie van H2- en H3-koppen. Daarnaast zijn semantische landmarks zoals header, nav, main en footer aanwezig, waardoor gebruikers van screenreaders efficiënt door de pagina kunnen navigeren.
+De website bevat één duidelijke H1-kop en een logische hierarchie van H2- en H3-koppen. Daarnaast zijn semantische landmarks zoals header, nav, main en footer aanwezig, waardoor gebruikers van screenreaders efficient door de pagina kunnen navigeren.
