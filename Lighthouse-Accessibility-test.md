@@ -5,7 +5,7 @@
 "Background and foreground colors do not have a sufficient contrast ratio."
 <br>
 <br>
-Het houdt vgm in dat de visuele hierarchie niet kloppend is, de kleuren contrast past niet bij elkaar en dat het botst.
+Het houdt vgm in dat de visuele hierarchie niet kloppend is, de kleuren contrast overlappen niet goed met elkaar. Het is niet goed leesbaar voor mensen die slecht ziend zijn.
 <br>
 <br>
 "<frame> or <iframe> elements do not have a title."
