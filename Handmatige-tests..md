@@ -1,5 +1,5 @@
 ## **_Keyboard Test_**
-Je kunt op de Hvana.nl pagina gemakkelijk scrollen met je pijltoetsen. Ook kan je met de tab toets gemakkelijk shiften door elk fragment. Enter/Spatie werken zoals het hoort.
+Je kunt op de Hvana.nl pagina gemakkelijk scrollen met je pijltoetsen. Ook kan je met de tab toets gemakkelijk shiften door elk interactieve element. Enter/Spatie werken, hiermee kan je navigeren door de pagina's heen.
 ## **_Screen reader Test_**
 Deze website is toegankelijk voor gebruikers met screen readers, alleen niet helemaal. Heel veel fragmenten bevatten tekst die niet worden voorgelezen die de lighthouse test al had aangegeven. Screen reader omschrijft geen afbeeldingen omdat die geen alt tekst hebben. 
 ## **_Interactieve Elements Test_**
