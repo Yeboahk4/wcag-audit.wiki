@@ -11,5 +11,10 @@ Het houdt vgm in dat de visuele hierarchie niet kloppend is, de kleuren contrast
 "<frame> or <iframe> elements do not have a title."
 <br>
 <br>
-(No clue)
-
+Deze attributies hebben geen titel, dit is niet handig voor screenreaders.
+<br>
+<br>
+"Links do not have a discernible name"
+<br>
+<br>
+Dit houdt in dat je link geen alternatieve naam heeft voor geval dat er geen afbeelding inlaadt, of voor screenreaders.
